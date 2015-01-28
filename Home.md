@@ -2,7 +2,7 @@
 
 Marvin is blinkbox Books' book ingestion system. It collects epubs, covers and ONIX files (industry standard book metadata XML documents) and creates editable, auditable records for books and contributors (authors, editors etc) such that any individual asset can be reprocessed in any order idempotently any number of times, with the minimum of storage.
 
-![Service Overview](img/service-overview.png)
+![Service Overview](wiki/img/service-overview.png)
 
 ## Quick overview
 
